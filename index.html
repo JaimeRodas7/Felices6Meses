@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para mi Esposa 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Video de fondo -->
+  <video autoplay muted loop playsinline id="video-fondo">
+    <source src="video/lluvia.mp4" type="video/mp4">
+  </video>
+
+  <!-- Pantalla de introducción -->
+  <div id="intro">
+    <h1 class="intro-text">💍 Para mi Esposa 💍</h1>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="contenido" id="contenido">
+    <h1 class="mensaje">💖 Felices 6 meses, mi amor 💖</h1>
+    <div id="subtitulos"></div>
+    <button id="boton-final" class="oculto">💌 Te amo 💌</button>
+  </div>
+
+  <!-- Carta de amor -->
+<div id="carta" class="oculto">
+  <div class="carta-contenido">
+    <button id="cerrar-carta">✖</button>
+    <h2>💌 Mi carta para ti 💌</h2>
+    <p id="texto-carta">
+      Mi amor, cada día contigo es un regalo.  
+      En estos seis meses he aprendido lo que realmente significa amar y ser amado.  
+      Eres mi paz, mi alegría y mi razón de sonreír.  
+      Gracias por existir, por amarme con tanta ternura y por hacer de mi vida un sueño hecho realidad.  
+      Te amo con todo mi corazón, hoy y siempre. 💖
+    </p>
+  </div>
+</div>
+
+
+
+  <!-- Audio de fondo -->
+  <audio id="audio" src="musica/cancion.mp3"></audio>
+
+  <!-- Sonido ambiental de lluvia -->
+<audio id="lluviaAudio" src="musica/lluvia-suave.wav" loop></audio>
+
+
+<div id="destello"></div>
+<div id="rayo"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
